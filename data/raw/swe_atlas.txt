@@ -1,0 +1,31 @@
+SWE-Atlas-QnA-AA Benchmark Score · Higher is better
+[Muse Code - Muse Wonder Full (max)](https://artificialanalysis.ai/agents/coding-agents)
+[Antigravity CLI - Gemini 4 Neon (xhigh)](https://artificialanalysis.ai/agents/coding-agents)
+[Claude Code - Claude Opus 5.5 (max)](https://artificialanalysis.ai/agents/coding-agents)
+[Claude Code - Claude Sonnet 5.5 (max)](https://artificialanalysis.ai/agents/coding-agents)
+[Grok Build - Grok 4.7 (xhigh)](https://artificialanalysis.ai/agents/coding-agents)
+[Claude Code - Claude Fable 5.2 (xhigh)](https://artificialanalysis.ai/agents/coding-agents)
+[DeepSeek Harness - DeepSeek V4.1 Flash 1017 (max)](https://artificialanalysis.ai/agents/coding-agents)
+[Muse Code - Muse Wonder (max)](https://artificialanalysis.ai/agents/coding-agents)
+[Antigravity CLI - Gemini 4 Hydrogen (xhigh)](https://artificialanalysis.ai/agents/coding-agents)
+[Mistral Vibe - Mistral Large 4 (high)](https://artificialanalysis.ai/agents/coding-agents)
+[OpenCode - GLM-5.3 (max)](https://artificialanalysis.ai/agents/coding-agents)
+[Kimi Code CLI - Kimi K3.1 Pro](https://artificialanalysis.ai/agents/coding-agents)
+[Codex - GPT-6.2 Astra (max)](https://artificialanalysis.ai/agents/coding-agents)
+[Muse Code - Muse Ember (max)](https://artificialanalysis.ai/agents/coding-agents)
+[Codex - GPT-6.2 Sol (xhigh)](https://artificialanalysis.ai/agents/coding-agents)
+69
+68
+66
+64
+63
+62
+62
+62
+60
+59
+59
+57
+55
+55
+51
